@@ -1,0 +1,29 @@
+SHIVAM BAJPAI | 075042 | ASSIGNMENT 2
+
+1. Extract this assignment folder to C:/DBMS/mongoDB/assignment02/.
+2. In Atlas, use a running cluster and a database user with readWrite permission
+   on bdma_075042_assignment2. Allow your current IP in Atlas Network Access.
+3. Connect Compass to that cluster using its Atlas Connect > Compass instructions.
+4. Open the connected MongoDB Shell in Compass and execute this one command.
+
+load("C:/DBMS/mongoDB/assignment02/Shivam_075042_Assignment2.js")
+
+Use your actual file location with forward slashes. If your Compass edition
+has no shell, use standalone mongosh connected through Atlas Connect > Shell.
+This command belongs in mongosh, not in the Documents filter or Aggregations tab.
+
+5. Wait for PASS. Refresh the database list and open bdma_075042_assignment2.
+6. Inspect raw data, clean data, the log and results collections.
+7. For a visual query demonstration, open the relevant clean collection's
+   Aggregations tab in Text mode and paste a Compass/*.json pipeline.
+8. Submit the JS file with data, outputs, dictionary and explanation as directed.
+
+The main JS already contains its source data. Do not import the datasets first.
+No Python, Redis or extra runtime is required. No URI or password is in the file.
+Use a dedicated assignment database. Reruns check existing data and insert only
+missing documents. Conflicting or extra records stop the script. It does not
+clear collections. If you have edited its working records, inspect the changes
+and use a fresh database name in the script when you need a separate attempt.
+
+Every number printed has automatic checks. Evidence/Execution_Test.txt is a
+local MongoDB 7 / mongosh 2.5.6 test, not proof of running in your Atlas account.
